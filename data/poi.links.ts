@@ -41,4 +41,6 @@ export const poiMapUrl: Record<PoiId, string> = {
   sam_bass: 'https://maps.app.goo.gl/EXBAEJtmB2VoPcaX9',
   sw_university: 'https://maps.app.goo.gl/D8K9Lw4dfGeEZJef6',
   inner_space: 'https://maps.app.goo.gl/LitLeHdiyFGfPW2n7',
+  lbj_museum: 'https://maps.app.goo.gl/j4KQSzSUhjNvBSHy5',
+  hays_court: 'https://maps.app.goo.gl/ZCBms562e7vQ2PYM6',
 };

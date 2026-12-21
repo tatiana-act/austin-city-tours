@@ -92,6 +92,7 @@ export const programPoi = {
     { poi: 'sw_university', day: 2 },
     { poi: 'inner_space', day: 2 },
   ],
+  SMar: [{ poi: 'lbj_museum' }, { poi: 'hays_court' }],
 } as const satisfies Partial<Record<ProgramId, readonly PoiRef[]>>;
 
 export type PoiId = (typeof programPoi)[keyof typeof programPoi][number]['poi'];

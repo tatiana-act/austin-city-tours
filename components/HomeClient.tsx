@@ -24,7 +24,7 @@ const HomeClient: React.FC<HomeClientProps> = ({ allTours, tours, poiByProgram, 
             {(handleBookTour) => (
                 <>
                     <ToursSection tours={tours} poiByProgram={poiByProgram} onBookTour={handleBookTour} isMobileDevice={isMobileDevice} />
-                    <UpcomingToursSection allTours={allTours} upcomingTours={upcomingTours} onReserveSpot={handleBookTour} isMobileDevice={isMobileDevice} locale={locale} />
+                    {/*<UpcomingToursSection allTours={allTours} upcomingTours={upcomingTours} onReserveSpot={handleBookTour} isMobileDevice={isMobileDevice} locale={locale} />*/}
                 </>
             )}
         </BookingManager>
