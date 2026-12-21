@@ -21,7 +21,8 @@ export type ProgramId =
   | 'Acstm'
   | 'Albjwc'
   | 'Amhry'
-  | 'Milt';
+  | 'Milt'
+  | 'SMar';
 
 // `day` groups a multi-day programme. Only `Auswe` has one; everywhere else the
 // field is absent and the list renders flat.
