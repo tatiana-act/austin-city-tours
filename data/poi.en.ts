@@ -7,7 +7,7 @@ export const poiEn: Record<PoiId, PoiText> = {
   capitol: {
     name: 'Texas State Capitol',
     description:
-      "The 1888 Capitol building towers over downtown Austin at the head of Congress Avenue. It is one of the tallest state capitols in the United States — taller even than the Capitol in Washington.",
+      'The 1888 Capitol building towers over downtown Austin at the head of Congress Avenue. It is one of the tallest state capitols in the United States — taller even than the Capitol in Washington.',
   },
   old_bakery: {
     name: 'Old Bakery and Emporium',
@@ -22,17 +22,17 @@ export const poiEn: Record<PoiId, PoiText> = {
   st_mary: {
     name: "Saint Mary's Cathedral",
     description:
-      "Designed by Nicholas J. Clayton and completed in 1884, Saint Mary Cathedral is the mother church of the Catholic Diocese of Austin.",
+      'Designed by Nicholas J. Clayton and completed in 1884, Saint Mary Cathedral is the mother church of the Catholic Diocese of Austin.',
   },
   paramount: {
     name: 'Paramount Theatre',
     description:
-      "The 1915 Paramount Theatre on Congress Avenue is built in the Neoclassical style. Listed on the National Register of Historic Places, it has delighted audiences with vaudeville, film, and live performances for more than a century. Above the windows sit notable reliefs of theatrical masks.",
+      'The 1915 Paramount Theatre on Congress Avenue is built in the Neoclassical style. Listed on the National Register of Historic Places, it has delighted audiences with vaudeville, film, and live performances for more than a century. Above the windows sit notable reliefs of theatrical masks.',
   },
   norwood: {
     name: 'Norwood Tower',
     description:
-      "Austin's only Neo-Gothic skyscraper was built in 1929 and partially rebuilt in 1983. It was a favorite building of President Lyndon Johnson's wife, Claudia \"Lady Bird\" Johnson; her daughters purchased the penthouse and still own it today.",
+      'Austin\'s only Neo-Gothic skyscraper was built in 1929 and partially rebuilt in 1983. It was a favorite building of President Lyndon Johnson\'s wife, Claudia "Lady Bird" Johnson; her daughters purchased the penthouse and still own it today.',
   },
   angelina: {
     name: 'Angelina Eberly Statue',
@@ -42,17 +42,17 @@ export const poiEn: Record<PoiId, PoiText> = {
   driskill: {
     name: 'The Driskill',
     description:
-      "The 1886 Driskill hotel, built in the Romanesque Revival style at the corner of 6th and Brazos, is the oldest operating hotel in Austin. Once famed as the finest hotel south of St. Louis, the Driskill remains one of the most legendary landmarks in Texas.",
+      'The 1886 Driskill hotel, built in the Romanesque Revival style at the corner of 6th and Brazos, is the oldest operating hotel in Austin. Once famed as the finest hotel south of St. Louis, the Driskill remains one of the most legendary landmarks in Texas.',
   },
   txdot: {
     name: 'TxDOT Headquarters',
     description:
-      "This eight-story 1933 building is one of the finest examples of Art Deco style. By day the Texas Department of Transportation runs things here, but by night the building passes into the realm of ghosts and spirits. The last successful hunt for otherworldly forces took place in 2010!",
+      'This eight-story 1933 building is one of the finest examples of Art Deco style. By day the Texas Department of Transportation runs things here, but by night the building passes into the realm of ghosts and spirits. The last successful hunt for otherworldly forces took place in 2010!',
   },
   land_office: {
     name: 'General Land Office Building',
     description:
-      "Built in 1857 in the style of German Baroque castles. For a time William Sydney Porter — the future writer O. Henry — worked here.",
+      'Built in 1857 in the style of German Baroque castles. For a time William Sydney Porter — the future writer O. Henry — worked here.',
   },
   history_cen: {
     name: 'Austin History Center',
@@ -77,27 +77,27 @@ export const poiEn: Record<PoiId, PoiText> = {
   bremond: {
     name: 'Bremond Block Historic District',
     description:
-      "A jewel of Austin, an elite district of several generations of a single family of entrepreneurs and bankers. An ensemble of eleven Victorian homes built between 1850 and 1910 for the Bremond family.",
+      'A jewel of Austin, an elite district of several generations of a single family of entrepreneurs and bankers. An ensemble of eleven Victorian homes built between 1850 and 1910 for the Bremond family.',
   },
   john_bremond: {
     name: 'John Bremond House',
     description:
-      "The 1886 John Bremond House is the jewel of the Bremond Block, the most beautiful mansion in the Second French Empire style. Since 1969 it has housed the headquarters of the Texas Classroom Teachers Association.",
+      'The 1886 John Bremond House is the jewel of the Bremond Block, the most beautiful mansion in the Second French Empire style. Since 1969 it has housed the headquarters of the Texas Classroom Teachers Association.',
   },
   pier_bremond: {
     name: 'Pierre Bremond House',
     description:
-      "Built in 1898, the Pierre Bremond House completed the formation of the Bremond family block. This home is built in a strict yet elegant Queen Anne style.",
+      'Built in 1898, the Pierre Bremond House completed the formation of the Bremond family block. This home is built in a strict yet elegant Queen Anne style.',
   },
   eug_bremond: {
     name: 'Eugene Bremond House',
     description:
-      "The 1873 Eugene Bremond House is an Italian-style residence, the only surviving wooden mansion in the Bremond Block.",
+      'The 1873 Eugene Bremond House is an Italian-style residence, the only surviving wooden mansion in the Bremond Block.',
   },
   north_cottage: {
     name: 'North Cottage',
     description:
-      "An 1874 cottage of Harvey and Catherine North, founders of the nearby Chateau Bellevue.",
+      'An 1874 cottage of Harvey and Catherine North, founders of the nearby Chateau Bellevue.',
   },
   chateau: {
     name: 'Chateau Bellevue',
@@ -107,7 +107,7 @@ export const poiEn: Record<PoiId, PoiText> = {
   mayfield: {
     name: 'Mayfield Park',
     description:
-      "A fully restored 1870s cottage with terraced gardens, koi ponds, and a flock of free-roaming peacocks. A serene corner of old Austin.",
+      'A fully restored 1870s cottage with terraced gardens, koi ponds, and a flock of free-roaming peacocks. A serene corner of old Austin.',
   },
   covert: {
     name: 'Covert Park at Mount Bonnell',
@@ -137,12 +137,12 @@ export const poiEn: Record<PoiId, PoiText> = {
   city_post: {
     name: 'City Post',
     description:
-      "The building is constructed in a strict Neoclassical style. At various times it has housed both the federal post office and City Hall, and in 2021 the City Post Chophouse restaurant opened. Inside, the original finishes from its days as a post office have been preserved.",
+      'The building is constructed in a strict Neoclassical style. At various times it has housed both the federal post office and City Hall, and in 2021 the City Post Chophouse restaurant opened. Inside, the original finishes from its days as a post office have been preserved.',
   },
   gtown_art: {
     name: 'Georgetown Art Center',
     description:
-      "The old firehouse (circa 1892) has been rebuilt as an art center. Here local history meets contemporary art.",
+      'The old firehouse (circa 1892) has been rebuilt as an art center. Here local history meets contemporary art.',
   },
   grace_center: {
     name: 'Grace Heritage Center',
@@ -152,17 +152,17 @@ export const poiEn: Record<PoiId, PoiText> = {
   chisholm: {
     name: 'Chisholm Trail and Brushy Creek',
     description:
-      "Round Rock grew up at a natural ford across Brushy Creek. Since a settlement named Brushy Creek already existed in Texas, the place was named for the round limestone rock lying in the creek nearby. That is how Round Rock got its name.",
+      'Round Rock grew up at a natural ford across Brushy Creek. Since a settlement named Brushy Creek already existed in Texas, the place was named for the round limestone rock lying in the creek nearby. That is how Round Rock got its name.',
   },
   rr_hall: {
     name: 'Round Rock City Hall',
     description:
-      "Round Rock City Hall stands in the heart of downtown, where limestone buildings form a historic district. It is the modern hub of one of the fastest-growing cities in the United States.",
+      'Round Rock City Hall stands in the heart of downtown, where limestone buildings form a historic district. It is the modern hub of one of the fastest-growing cities in the United States.',
   },
   woodbine: {
     name: 'Woodbine Mansion',
     description:
-      "The Woodbine Mansion in Round Rock was built in 1895–1900 by the Page Brothers for a prosperous family of Swedish immigrants, and remodeled in 1931 in the Neoclassical style.",
+      'The Woodbine Mansion in Round Rock was built in 1895–1900 by the Page Brothers for a prosperous family of Swedish immigrants, and remodeled in 1931 in the Neoclassical style.',
   },
   rr_post: {
     name: 'Round Rock Old Post Office',
@@ -177,11 +177,21 @@ export const poiEn: Record<PoiId, PoiText> = {
   sw_university: {
     name: 'Southwestern University',
     description:
-      "Founded in 1840, Southwestern University in Georgetown is considered the oldest institution of higher education in Texas. Today it is a small private university.",
+      'Founded in 1840, Southwestern University in Georgetown is considered the oldest institution of higher education in Texas. Today it is a small private university.',
   },
   inner_space: {
     name: 'Inner Space Cavern',
     description:
-      "Hidden beneath Interstate 35 for tens of thousands of years, Inner Space Cavern was only discovered in 1963, when highway drillers broke through 40 feet of limestone into a vast cave full of fossils.",
+      'Hidden beneath Interstate 35 for tens of thousands of years, Inner Space Cavern was only discovered in 1963, when highway drillers broke through 40 feet of limestone into a vast cave full of fossils.',
+  },
+  lbj_museum: {
+    name: 'LBJ Museum of San Marcos',
+    description:
+      'This small museum on Guadalupe Street tells the story of the 36th U.S. President\'s college years and the beginning of his career. Its collection includes photographs, paintings, documents, and memorabilia, while the second floor features an exhibit on the "Lady Bird Special", the First Lady\'s 1964 campaign train trip.',
+  },
+  hays_court: {
+    name: 'Hays County Courthouse',
+    description:
+      'This buff-and-gray brick building on a rusticated limestone base is crowned with a copper dome topped by a statue of Lady Justice. It is listed on the National Register of Historic Places, and a small county museum operates on the first floor.',
   },
 };

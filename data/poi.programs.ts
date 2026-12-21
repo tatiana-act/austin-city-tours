@@ -21,7 +21,8 @@ export type ProgramId =
   | 'Acstm'
   | 'Albjwc'
   | 'Amhry'
-  | 'Milt';
+  | 'Milt'
+  | 'SMar';
 
 // `day` groups a multi-day programme. Only `Auswe` has one; everywhere else the
 // field is absent and the list renders flat.
@@ -92,6 +93,7 @@ export const programPoi = {
     { poi: 'sw_university', day: 2 },
     { poi: 'inner_space', day: 2 },
   ],
+  SMar: [{ poi: 'lbj_museum' }, { poi: 'hays_court' }],
 } as const satisfies Partial<Record<ProgramId, readonly PoiRef[]>>;
 
 export type PoiId = (typeof programPoi)[keyof typeof programPoi][number]['poi'];
